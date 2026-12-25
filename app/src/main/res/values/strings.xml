@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rstar Assistant</string>
+    <string name="developer_url">https://play.google.com/store/apps/dev?id=7820001253688402806</string>
+    <string name="privacy_url"></string>
+    <string name="privacy_summary">Rstar Assistant has no ads or analytics. When you ask an AI question, the question and any device data you explicitly approve are sent to the selected provider directly over HTTPS. Your API key authenticates that request. Keys can be kept in memory or encrypted locally with Android Keystore. No developer backend, automatic device uploads, screen capture, contacts, location, or conversation-history storage. Opt-in camera and microphone recognition run locally. Explicit audio recordings are saved to shared Music storage. Spoken questions are sent only when approved or automatic sending is enabled. Provider processing and retention are governed by their own terms. Rstar Apps develops this app independently.</string>
+    <string name="role_missing">Default assistant: not selected</string>
+    <string name="role_selected">Default assistant: Rstar selected</string>
+    <string name="role_initializing">Assistant selected · waiting for system service</string>
+    <string name="role_unsupported">Default assistant role unavailable on this device</string>
+    <string name="set_assistant">Set as default assistant</string>
+    <string name="manage_assistant">Manage default assistant</string>
+    <string name="test_assistant">Test assistant panel</string>
+    <string name="stage_note">Wake-word standby and lock-screen access must be enabled in Assistant settings. A gesture is not identity verification.</string>
+    <string name="version_format">Version %1$s</string>
+</resources>

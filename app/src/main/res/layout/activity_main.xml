@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/rstar_black">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="0dp" android:layout_height="?attr/actionBarSize" android:background="@color/rstar_black" app:title="@string/app_name" app:titleTextColor="@color/rstar_white" app:logo="@drawable/ic_rstar_gesture" app:logoAdjustViewBounds="true" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="0dp" android:layout_height="0dp" android:fillViewport="true" app:layout_constraintTop_toBottomOf="@id/toolbar" app:layout_constraintBottom_toTopOf="@id/footer" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your personal assistant" android:textSize="26sp" android:textStyle="bold" android:textColor="@color/rstar_white"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Ask questions, recognize gestures and control supported phone actions." android:textSize="14sp" android:textColor="@color/rstar_gray"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/askAiButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="20dp" android:text="Ask Rstar" android:textColor="@color/rstar_black" app:cornerRadius="12dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/deviceInfoButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Device information" app:cornerRadius="12dp"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/aiSettingsButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="AI providers &amp; API keys" app:cornerRadius="12dp"/>
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" app:cardBackgroundColor="@color/rstar_surface" app:cardCornerRadius="18dp" app:strokeColor="@color/rstar_outline" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:orientation="vertical">
+                    <TextView android:id="@+id/assistantStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/role_missing" android:textColor="@color/rstar_white" android:textSize="17sp" android:accessibilityLiveRegion="polite" android:textStyle="bold"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/defaultAssistantButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/set_assistant" android:textColor="@color/rstar_black" app:cornerRadius="12dp"/>
+                    <com.google.android.material.button.MaterialButton android:id="@+id/testAssistantButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/test_assistant" android:enabled="false" app:cornerRadius="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="12dp">
+                <TextView android:id="@+id/wakeState" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="@color/rstar_green" android:layout_marginTop="8dp" android:text="Standby off"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/standbyToggleButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Enable Hey Rstar" android:textColor="@color/rstar_black" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/manualPanelButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Open assistant panel" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/gestureTestButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Test hand gestures" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/mappingButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Configure gesture actions" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/settingsButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Assistant settings" app:cornerRadius="12dp"/>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="@string/stage_note" android:textColor="@color/rstar_gray" android:textSize="13sp"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:id="@+id/footer" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="6dp" android:paddingStart="8dp" android:paddingEnd="8dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/rstar_outline"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/rateButton" style="@style/RstarFooterButton" android:text="Rate app"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/moreButton" style="@style/RstarFooterButton" android:text="More apps"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/privacyButton" style="@style/RstarFooterButton" android:text="Privacy"/>
+        </LinearLayout>
+        <TextView android:id="@+id/versionText" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="11sp" android:textColor="@color/rstar_gray"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="rstar_green">#1ADA3A</color>
+    <color name="rstar_green_dark">#0C9E29</color>
+    <color name="rstar_black">#000000</color>
+    <color name="rstar_surface">#111512</color>
+    <color name="rstar_outline">#2E4133</color>
+    <color name="rstar_white">#FFFFFF</color>
+    <color name="rstar_gray">#A5B0A8</color>
+</resources>

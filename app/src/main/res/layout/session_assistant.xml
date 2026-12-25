@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/sessionRoot" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#33000000">
+    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:layout_margin="16dp" app:cardBackgroundColor="@color/rstar_black" app:cardCornerRadius="24dp" app:strokeColor="@color/rstar_green" app:strokeWidth="1dp">
+        <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="false">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_rstar_gesture" android:contentDescription="@null"/>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Rstar Assistant" android:textStyle="bold" android:textSize="20sp" android:textColor="@color/rstar_white"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show a gesture or ask a question" android:textColor="@color/rstar_green"/>
+                    </LinearLayout>
+                </LinearLayout>
+                <androidx.camera.view.PreviewView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginTop="8dp" android:background="@color/rstar_surface"/>
+                <TextView android:id="@+id/gestureResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/rstar_green" android:layout_marginTop="8dp" android:text="Show your hand"/>
+                <TextView android:id="@+id/sessionStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/rstar_white" android:layout_marginTop="8dp" android:text="Assistant ready"/>
+                <TextView android:id="@+id/answerText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="15sp" android:textColor="@color/rstar_white" android:layout_marginTop="8dp" android:text="" android:textIsSelectable="true"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/sendVoiceButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/rstar_black" android:text="Send question to AI" app:cornerRadius="12dp" android:visibility="gone"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/recordButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/rstar_black" android:text="Confirm and start recording" app:cornerRadius="12dp" android:visibility="gone"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/gestureButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Gesture" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/voiceButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Voice question" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/unlockButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/rstar_black" android:text="Unlock with Android" app:cornerRadius="12dp" android:visibility="gone"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/askAiButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Open AI chat" app:cornerRadius="12dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/closeSessionButton" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton" android:text="Close assistant" app:cornerRadius="12dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

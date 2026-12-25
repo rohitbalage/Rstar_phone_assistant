@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/rstar_black">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:title="Gesture test" app:titleTextColor="@color/rstar_white" android:background="@color/rstar_black"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <androidx.camera.view.PreviewView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="320dp" android:layout_marginTop="8dp" android:background="@color/rstar_surface"/>
+            <TextView android:id="@+id/testStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/rstar_white" android:layout_marginTop="8dp" android:text="Camera off"/>
+            <TextView android:id="@+id/stableResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="@color/rstar_green" android:layout_marginTop="8dp" android:text="Show a supported gesture"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/startButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/rstar_black" android:text="Start camera" app:cornerRadius="12dp"/>
+            <TextView android:id="@+id/gestureGuide" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="@color/rstar_gray" android:layout_marginTop="8dp" android:text=""/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

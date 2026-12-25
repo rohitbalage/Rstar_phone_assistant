@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="com.rrbofficial.rstarassistant.assistant.RstarVoiceSessionService"
+    android:recognitionService="com.rrbofficial.rstarassistant.assistant.RstarRecognitionService"
+    android:settingsActivity="com.rrbofficial.rstarassistant.MainActivity"
+    android:supportsAssist="true"
+    android:supportsLocalInteraction="true"
+    android:supportsLaunchVoiceAssistFromKeyguard="true" />

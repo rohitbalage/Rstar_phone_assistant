@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/rstar_black">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:title="Device information" app:titleTextColor="@color/rstar_white"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="18dp" android:text="Local snapshot. Nothing on this screen is sent to AI or uploaded automatically."
+        android:textColor="@color/rstar_gray" android:textSize="14sp"/>
+    <com.google.android.material.button.MaterialButton android:id="@+id/refreshButton"
+        style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginStart="18dp" android:layout_marginEnd="18dp"
+        android:text="Refresh readings" app:cornerRadius="12dp"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/infoContainer" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp"/>
+    </ScrollView>
+</LinearLayout>
